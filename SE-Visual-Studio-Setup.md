@@ -19,7 +19,7 @@ This whole guide will be based on having followed the **BE Blender Setup** guide
 2. Select the template of **Other Project Types** > **Visual Studio Solutions** > **Blank Solution**
 3. At the bottom of the *New Project* dialog enter the following:
    * *Name:* **Space Engineers Mods**
-   * *Location:* **D:\Modding\SpaceEngineers\\\Mods\\**
+   * *Location:* **D:\Modding\SpaceEngineers\\Mods\\**
    * *Solution name:* Space Engineers Mods
    * *Framework:* .NET Framework 4.6.1
    * *Create directory for solution*: **Unchecked**
